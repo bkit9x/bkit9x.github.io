@@ -223,15 +223,15 @@ description = "Blog chia sẻ kiến thức về lập trình mà tôi biết đ
   provider = "giscus"
 
     [params.comments.giscus]
-    repo = "Ice-Hazymoon/hugo-theme-luna"
-    repoID = "R_kgDOHQOwYw"
-    category = "Comments"
-    categoryID = "DIC_kwDOHQOwY84CP0Sy"
+    repo = "bkit9x/bkit9x.github.io"
+    repoID = "R_kgDOIMmKsw"
+    category = "Announcements"
+    categoryID = "DIC_kwDOIMmKs84DMXRO"
     mapping = "title"
     reactionsEnabled = 1
     emitMetadata = 0
     lazy = false
-    lang = "en"
+    lang = "vi"
 
   [params.rss]
   enabled = true
