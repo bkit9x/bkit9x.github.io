@@ -1,0 +1,165 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - button "VectorForge" [ref=e5] [cursor=pointer]
+    - navigation "Điều hướng chính" [ref=e6]:
+      - button "Giới thiệu" [ref=e7] [cursor=pointer]
+      - button "Studio SVG" [active] [ref=e8] [cursor=pointer]
+      - button "Thư viện mẫu" [ref=e9] [cursor=pointer]
+      - button "Phân tích chức năng" [ref=e10] [cursor=pointer]
+      - button "Cấu hình AI" [ref=e11] [cursor=pointer]
+    - button "Xuất SVG" [ref=e13] [cursor=pointer]
+  - main [ref=e177]:
+    - complementary [ref=e178]:
+      - generic [ref=e180]:
+        - button "Lớp & Hình khối" [ref=e181] [cursor=pointer]
+        - button "AI Vector" [ref=e182] [cursor=pointer]
+      - generic [ref=e187]:
+        - generic [ref=e188]:
+          - generic [ref=e189]: Thêm hình khối
+          - generic [ref=e190]:
+            - button "Chữ nhật" [ref=e191] [cursor=pointer]
+            - button "Hình tròn" [ref=e195] [cursor=pointer]
+            - button "Elip" [ref=e199] [cursor=pointer]
+            - button "Đoạn thẳng" [ref=e203] [cursor=pointer]
+            - button "Tam giác (3)" [ref=e207] [cursor=pointer]
+            - button "Path" [ref=e211] [cursor=pointer]
+            - button "Chữ" [ref=e217] [cursor=pointer]
+          - generic [ref=e221]:
+            - generic [ref=e222]: Đa giác đều (5–8 cạnh)
+            - generic [ref=e223]:
+              - button "5 cạnh" [ref=e224] [cursor=pointer]
+              - button "6 cạnh" [ref=e228] [cursor=pointer]
+              - button "7 cạnh" [ref=e232] [cursor=pointer]
+              - button "8 cạnh" [ref=e236] [cursor=pointer]
+        - generic [ref=e240]: Cây cấu trúc SVG
+        - generic [ref=e242]:
+          - generic [ref=e243] [cursor=pointer]:
+            - generic [ref=e244]:
+              - generic [ref=e245]: <rect>
+              - generic [ref=e246]: "#bg_card"
+            - generic [ref=e247]:
+              - button "Di chuyển lên" [ref=e248]
+              - button "Di chuyển xuống" [ref=e251]
+              - button "Ẩn lớp" [ref=e254]
+              - button "Nhân bản" [ref=e258]
+              - button "Xóa phần tử" [ref=e262]
+          - generic [ref=e266] [cursor=pointer]:
+            - generic [ref=e267]:
+              - generic [ref=e268]: <circle>
+              - generic [ref=e269]: "#sun_orb"
+            - generic [ref=e270]:
+              - button "Di chuyển lên" [ref=e271]
+              - button "Di chuyển xuống" [ref=e274]
+              - button "Ẩn lớp" [ref=e277]
+              - button "Nhân bản" [ref=e281]
+              - button "Xóa phần tử" [ref=e285]
+          - generic [ref=e289] [cursor=pointer]:
+            - generic [ref=e290]:
+              - generic [ref=e291]: <polygon>
+              - generic [ref=e292]: "#hex_accent"
+            - generic [ref=e293]:
+              - button "Di chuyển lên" [ref=e294]
+              - button "Di chuyển xuống" [ref=e297]
+              - button "Ẩn lớp" [ref=e300]
+              - button "Nhân bản" [ref=e304]
+              - button "Xóa phần tử" [ref=e308]
+          - generic [ref=e312] [cursor=pointer]:
+            - generic [ref=e313]:
+              - generic [ref=e314]: <path>
+              - generic [ref=e315]: "#wave_curve"
+            - generic [ref=e316]:
+              - button "Di chuyển lên" [ref=e317]
+              - button "Di chuyển xuống" [ref=e320]
+              - button "Ẩn lớp" [ref=e323]
+              - button "Nhân bản" [ref=e327]
+              - button "Xóa phần tử" [ref=e331]
+    - generic [ref=e335]:
+      - generic [ref=e336]:
+        - generic [ref=e337]:
+          - generic [ref=e338]:
+            - button "Canvas" [ref=e339] [cursor=pointer]
+            - button "Chia đôi" [ref=e340] [cursor=pointer]
+            - button "Mã XML" [ref=e341] [cursor=pointer]
+          - generic [ref=e343]:
+            - button "Chọn & Di chuyển (V)" [ref=e344] [cursor=pointer]
+            - button "Quét vùng chọn (M)" [ref=e347] [cursor=pointer]
+            - button "Trượt khung nhìn (H / Space)" [ref=e353] [cursor=pointer]
+            - button "Vẽ Hình chữ nhật (R)" [ref=e359] [cursor=pointer]
+            - button "Vẽ Hình tròn (O)" [ref=e362] [cursor=pointer]
+            - button "Vẽ Đoạn thẳng (L)" [ref=e365] [cursor=pointer]
+            - button "Vẽ Đa giác từng đỉnh (G)" [ref=e368] [cursor=pointer]
+            - button "Bút vẽ Path & Bezier cong (P)" [ref=e371] [cursor=pointer]
+          - button "Hoàn tác (Ctrl+Z)" [disabled] [ref=e378]
+          - button "Làm lại (Ctrl+Shift+Z)" [disabled] [ref=e382]
+          - button "Mở" [ref=e386] [cursor=pointer]
+        - generic [ref=e391]:
+          - combobox "Nền canvas" [ref=e392] [cursor=pointer]:
+            - option "Caro sáng" [selected]
+            - option "Caro tối"
+            - option "Trắng"
+            - option "Tối"
+            - option "Lưới"
+          - button "Hiển thị đường viền phần tử" [ref=e393] [cursor=pointer]
+          - generic [ref=e399]:
+            - button "Thu nhỏ (-)" [ref=e400] [cursor=pointer]
+            - generic [ref=e404]: 100%
+            - button "Phóng to (+)" [ref=e405] [cursor=pointer]
+            - button "Đặt lại khung nhìn (0)" [ref=e409] [cursor=pointer]
+          - button "Danh sách phím tắt (?)" [ref=e415] [cursor=pointer]
+          - button "Chuyển giao diện tối" [ref=e418] [cursor=pointer]
+      - generic [ref=e421]:
+        - generic [ref=e422]: "viewBox: 0 0 400 300 · Double-click đoạn thẳng/đa giác/path để chia nhỏ & sửa điểm · Nhấn ? xem phím tắt"
+        - generic [ref=e430]:
+          - generic [ref=e431]:
+            - generic:
+              - generic [ref=e436]: Mã nguồn SVG
+              - generic [ref=e437]: (6 dòng)
+            - generic [ref=e438]:
+              - button "Định dạng" [ref=e439] [cursor=pointer]
+              - button "Tối ưu" [ref=e440] [cursor=pointer]
+              - button "Sao chép" [ref=e445] [cursor=pointer]
+          - generic [ref=e450]:
+            - generic [aria-hidden] [ref=e451]:
+              - generic [ref=e452]: "1"
+              - generic [ref=e453]: "2"
+              - generic [ref=e454]: "3"
+              - generic [ref=e455]: "4"
+              - generic [ref=e456]: "5"
+              - generic [ref=e457]: "6"
+            - generic [ref=e459]:
+              - generic [aria-hidden]: <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300"> <rect id="bg_card" x="40" y="36" width="320" height="228" rx="16" fill="#eff6ff" stroke="#bfdbfe" stroke-width="2" /> <circle id="sun_orb" cx="128" cy="116" r="34" fill="#2563eb" fill-opacity="0.9" /> <polygon id="hex_accent" points="256,82 292,103 292,145 256,166 220,145 220,103" fill="#0ea5e9" fill-opacity="0.88" /> <path id="wave_curve" d="M 88 206 C 148 164 236 244 312 192" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round" /> </svg>
+              - textbox "Trình soạn thảo mã SVG" [ref=e460]: <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300"> <rect id="bg_card" x="40" y="36" width="320" height="228" rx="16" fill="#eff6ff" stroke="#bfdbfe" stroke-width="2" /> <circle id="sun_orb" cx="128" cy="116" r="34" fill="#2563eb" fill-opacity="0.9" /> <polygon id="hex_accent" points="256,82 292,103 292,145 256,166 220,145 220,103" fill="#0ea5e9" fill-opacity="0.88" /> <path id="wave_curve" d="M 88 206 C 148 164 236 244 312 192" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round" /> </svg>
+    - complementary [ref=e461]:
+      - heading "Thuộc tính tài liệu <svg>" [level=2] [ref=e463]
+      - generic [ref=e464]:
+        - generic [ref=e465]:
+          - generic [ref=e466]:
+            - generic [ref=e467]: Số phần tử
+            - generic [ref=e468]: "4"
+          - generic [ref=e469]:
+            - generic [ref=e470]: Dung lượng
+            - generic [ref=e471]: 0.54 KB
+        - generic [ref=e472]:
+          - generic [ref=e473]: Khung tọa độ (viewBox)
+          - generic [ref=e474]:
+            - generic [ref=e475]:
+              - generic [ref=e476]: minX
+              - spinbutton [ref=e477]: "0"
+            - generic [ref=e478]:
+              - generic [ref=e479]: minY
+              - spinbutton [ref=e480]: "0"
+            - generic [ref=e481]:
+              - generic [ref=e482]: Rộng (W)
+              - spinbutton [ref=e483]: "400"
+            - generic [ref=e484]:
+              - generic [ref=e485]: Cao (H)
+              - spinbutton [ref=e486]: "300"
+          - generic [ref=e487]:
+            - button "24×24" [ref=e488] [cursor=pointer]
+            - button "400×300" [ref=e489] [cursor=pointer]
+            - button "512×512" [ref=e490] [cursor=pointer]
+        - generic [ref=e491]:
+          - generic [ref=e492]: Thao tác nhanh
+          - button "Tối ưu hóa & làm gọn mã SVG" [ref=e493] [cursor=pointer]
+          - button "Lưu vào Thư viện Server" [ref=e494] [cursor=pointer]
+          - button "Xuất SVG / PNG / React JSX" [ref=e495] [cursor=pointer]

@@ -1,0 +1,136 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - button "VectorForge" [ref=e5] [cursor=pointer]
+    - navigation "Điều hướng chính" [ref=e6]:
+      - button "Giới thiệu" [ref=e7] [cursor=pointer]
+      - button "Studio SVG" [ref=e8] [cursor=pointer]
+      - button "Thư viện mẫu" [ref=e9] [cursor=pointer]
+      - button "Phân tích chức năng" [ref=e10] [cursor=pointer]
+      - button "Cấu hình AI" [ref=e11] [cursor=pointer]
+    - button "Xuất SVG" [ref=e13] [cursor=pointer]
+  - main [ref=e14]:
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - generic [ref=e18]:
+            - paragraph [ref=e19]: VectorForge Studio · Thiết kế SVG trên trình duyệt · Tích hợp AI & đồng bộ XML
+            - heading "Xem, vẽ và chỉnh sửa SVG chính xác cùng trợ lý AI" [level=1] [ref=e20]
+            - paragraph [ref=e21]: "Làm việc đồng thời giữa khung vẽ trực quan và mã nguồn XML: kéo vẽ hình học, tạo đa giác 5–8 cạnh, chia nhỏ đoạn thẳng, uốn tay nắm Bezier và sinh hoặc chỉnh sửa vector qua backend AI tùy chỉnh."
+          - generic [ref=e22]:
+            - generic [ref=e23]:
+              - button "Mở Studio SVG" [ref=e24] [cursor=pointer]
+              - button "Khám phá thư viện mẫu" [ref=e28] [cursor=pointer]
+            - generic [ref=e30]:
+              - generic [ref=e31]: Hỗ trợ Google Gemini & OpenAI-Compatible HTTPS
+              - generic [aria-hidden] [ref=e32]: ·
+              - generic [ref=e33]: Lọc sạch SVG an toàn 2 lớp
+              - generic [aria-hidden] [ref=e34]: ·
+              - generic [ref=e35]: Xuất SVG, PNG 4x & React JSX
+        - img "Không gian thiết kế VectorForge Studio hiển thị bản vẽ đường cong Bezier và lưới tọa độ SVG" [ref=e39]
+      - generic [ref=e40]:
+        - generic [ref=e41]:
+          - generic [ref=e42]: 40 bước
+          - paragraph [ref=e43]: Lịch sử hoàn tác Undo / Redo đồng bộ cả canvas và XML
+        - generic [ref=e44]:
+          - generic [ref=e45]: 2–32 đoạn
+          - paragraph [ref=e46]: Chia nhỏ đoạn thẳng thành đường gấp khúc và chuyển sang Bezier
+        - generic [ref=e47]:
+          - generic [ref=e48]: 5 · 6 · 7 · 8 cạnh
+          - paragraph [ref=e49]: Vẽ trực tiếp đa giác đều hoặc chấm từng đỉnh tùy ý
+        - generic [ref=e50]:
+          - generic [ref=e51]: 25% – 400%
+          - paragraph [ref=e52]: Thu phóng khung nhìn chuẩn viewBox kèm nền caro và lưới kỹ thuật
+    - generic [ref=e53]:
+      - generic [ref=e54]:
+        - paragraph [ref=e55]: Tính năng cốt lõi
+        - heading "Đầy đủ công cụ từ phác thảo hình học đến tối ưu mã SVG sản xuất" [level=2] [ref=e56]
+        - paragraph [ref=e57]: Mọi thao tác vẽ, chọn nhóm, chỉnh sửa đỉnh hay gọi AI đều cập nhật trực tiếp lên cây DOM SVG chuẩn W3C.
+      - generic [ref=e58]:
+        - article [ref=e59]:
+          - img "Minh họa hình học đa giác 5-8 cạnh và đường cong Bezier với các nút điều khiển" [ref=e61]
+          - generic [ref=e62]:
+            - generic [ref=e63]:
+              - generic [ref=e64]: 01. Đồ họa tương tác · Đồng bộ mã XML tức thì
+              - heading "Vẽ trực tiếp, chia nhỏ đoạn thẳng và chỉnh tay nắm Bezier" [level=3] [ref=e65]
+              - paragraph [ref=e66]: Kéo vẽ hình chữ nhật, hình tròn, đoạn thẳng, đa giác đều 5–8 cạnh hoặc dùng bút Path kéo tiếp tuyến cong. Nhấp đúp vào bất kỳ đoạn thẳng, đa giác hay đường dẫn nào để chia nhỏ cạnh, thêm điểm bằng thuật toán De Casteljau, chuyển đổi nét thẳng/cong và tự động tô sáng đúng dòng XML tương ứng.
+            - generic [ref=e67]:
+              - generic [ref=e68]: Quét chọn hộp · Ctrl+A · Ctrl+C/V · Đẩy tọa độ bằng phím mũi tên
+              - button "Vẽ ngay trên Studio" [ref=e69] [cursor=pointer]
+        - article [ref=e73]:
+          - img "Kiến trúc cổng máy chủ AI chuyển đổi mô tả ngôn ngữ thành đồ họa vector SVG" [ref=e75]
+          - generic [ref=e76]:
+            - generic [ref=e77]:
+              - generic [ref=e78]: 02. Trợ lý AI Vector · Xác thực Quản trị viên
+              - heading "Tạo và sửa SVG bằng AI với Backend tùy chỉnh an toàn" [level=3] [ref=e79]
+              - paragraph [ref=e80]: Tạo mới biểu tượng, sơ đồ từ câu lệnh tiếng Việt hoặc yêu cầu AI tinh chỉnh trực tiếp mã SVG đang mở. Quản trị viên có thể chuyển đổi giữa Google Gemini và máy chủ tương thích OpenAI qua HTTPS công khai mà không để lộ API key về trình duyệt.
+            - generic [ref=e81]:
+              - generic [ref=e82]: Giới hạn tần suất IP · Kiểm tra độ trễ trực tiếp
+              - button "Cấu hình AI" [ref=e83] [cursor=pointer]
+      - generic [ref=e87]:
+        - article [ref=e88]:
+          - img "Bản in hệ thống biểu tượng vector hình học tối giản và dụng cụ đo kỹ thuật trên bàn đá sáng" [ref=e90]
+          - generic [ref=e91]:
+            - generic [ref=e92]:
+              - generic [ref=e93]: 03. Xuất bản & Bảo mật · Sẵn sàng triển khai
+              - heading "Tối ưu mã nguồn và xuất đa định dạng tức thì" [level=3] [ref=e94]
+              - paragraph [ref=e95]: Tự động làm tròn tọa độ thừa, xóa nhóm rỗng, lọc bỏ thẻ script và thuộc tính nguy hiểm trên cả trình duyệt lẫn máy chủ. Xuất ngay sang tệp .svg, ảnh PNG độ phân giải 1x–4x, component React JSX hoặc chuỗi Data URI.
+            - generic [ref=e96]:
+              - generic [ref=e97]: SVG · PNG 4x · React JSX · Data URI
+              - button "Mở Xuất SVG" [ref=e98] [cursor=pointer]
+        - generic [ref=e102]:
+          - generic [ref=e103]:
+            - generic [ref=e104]:
+              - paragraph [ref=e105]: Quy trình làm việc chuẩn · Hệ thống phím tắt
+              - heading "Từ ý tưởng đến mã SVG sạch trong 3 bước ngắn gọn" [level=3] [ref=e106]
+            - generic [ref=e107]:
+              - generic [ref=e108]:
+                - generic [ref=e109]: Bước 01
+                - generic [ref=e115]: Khởi tạo hoặc nạp tệp
+                - paragraph [ref=e116]: Kéo thả tệp .svg từ máy, chọn mẫu khởi tạo hoặc nhập mô tả cho AI dựng khung ban đầu.
+              - generic [ref=e117]:
+                - generic [ref=e118]: Bước 02
+                - generic [ref=e123]: Tinh chỉnh hình học & XML
+                - paragraph [ref=e124]: Vẽ thêm đa giác 5–8 cạnh, chia nhỏ đoạn thẳng, kéo điểm Bezier hoặc sửa trực tiếp mã XML.
+              - generic [ref=e125]:
+                - generic [ref=e126]: Bước 03
+                - generic [ref=e131]: Tối ưu & Xuất bản
+                - paragraph [ref=e132]: Rút gọn byte thừa, lưu vào thư viện chung hoặc tải về SVG, PNG nét cao và mã React JSX.
+          - generic [ref=e133]:
+            - generic [ref=e134]: Phím tắt thao tác nhanh trong Studio
+            - generic [ref=e135]:
+              - generic [ref=e136]:
+                - generic [ref=e137]: V / M / H
+                - generic [ref=e138]: Chọn phần tử, quét vùng chọn hộp và trượt khung nhìn
+              - generic [ref=e139]:
+                - generic [ref=e140]: R / O / L
+                - generic [ref=e141]: Kéo vẽ hình chữ nhật, hình tròn và đoạn thẳng trực tiếp
+              - generic [ref=e142]:
+                - generic [ref=e143]: G / P
+                - generic [ref=e144]: Vẽ đa giác tự do, đa giác đều 5–8 cạnh và bút đường cong Bezier
+              - generic [ref=e145]:
+                - generic [ref=e146]: E / Double-click
+                - generic [ref=e147]: Vào chế độ sửa điểm nút, chia nhỏ đoạn thẳng và kéo tay nắm cong
+              - generic [ref=e148]:
+                - generic [ref=e149]: Ctrl+A · Ctrl+C/V
+                - generic [ref=e150]: Chọn toàn bộ phần tử, sao chép và dán nhánh SVG kèm làm sạch mã
+              - generic [ref=e151]:
+                - generic [ref=e152]: Ctrl+Z · ?
+                - generic [ref=e153]: Hoàn tác 40 bước lịch sử và mở bảng tra cứu phím tắt đầy đủ
+    - generic [ref=e155]:
+      - generic [ref=e156]:
+        - heading "Sẵn sàng tạo và tinh chỉnh tệp SVG tiếp theo của bạn?" [level=2] [ref=e157]
+        - paragraph [ref=e158]: Mở thẳng không gian thiết kế hai chiều hoặc xem chi tiết kiến trúc 4 phân hệ đang vận hành phía sau ứng dụng.
+      - generic [ref=e159]:
+        - button "Xem phân tích chức năng" [ref=e160] [cursor=pointer]
+        - button "Bắt đầu với Studio SVG" [ref=e161] [cursor=pointer]
+    - generic [ref=e166]:
+      - generic [ref=e167]:
+        - img "VectorForge logo" [ref=e168]
+        - generic [ref=e169]: VectorForge Studio
+        - generic [aria-hidden] [ref=e170]: ·
+        - generic [ref=e171]: Trình xem, tạo & chỉnh sửa SVG tích hợp AI
+      - generic [ref=e172]:
+        - button "Studio SVG" [ref=e173] [cursor=pointer]
+        - button "Thư viện mẫu" [ref=e174] [cursor=pointer]
+        - button "Phân tích chức năng" [ref=e175] [cursor=pointer]
+        - button "Cấu hình AI" [ref=e176] [cursor=pointer]

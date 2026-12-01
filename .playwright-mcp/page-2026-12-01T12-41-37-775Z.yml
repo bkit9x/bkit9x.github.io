@@ -1,0 +1,61 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - button "AutoPDF Suite Gộp Word & PDF • Tách • Bảng vẽ • AI" [ref=e6] [cursor=pointer]:
+        - generic [ref=e12]:
+          - generic [ref=e13]:
+            - text: AutoPDF
+            - generic [ref=e14]: Suite
+          - generic [ref=e15]: Gộp Word & PDF • Tách • Bảng vẽ • AI
+      - generic [ref=e16]:
+        - button "Cấu hình xuất PDF & Quy tắc đặt tên" [ref=e17] [cursor=pointer]
+        - button "Google Drive" [ref=e21] [cursor=pointer]
+  - navigation "Chuyển đổi chức năng" [ref=e28]:
+    - generic [ref=e30]:
+      - button "Giới thiệu" [ref=e31] [cursor=pointer]
+      - button "Gộp tệp" [ref=e36] [cursor=pointer]
+      - button "Tách tệp" [ref=e42] [cursor=pointer]
+      - button "Bảng vẽ & Sửa" [ref=e50] [cursor=pointer]
+      - button "Ghép ảnh" [ref=e57] [cursor=pointer]
+      - button "Xử lý trang" [ref=e64] [cursor=pointer]
+  - main [ref=e69]:
+    - generic [ref=e304]:
+      - generic [ref=e305]:
+        - generic [ref=e306]:
+          - button "1. Máy tính cá nhân (Local)" [ref=e307]
+          - button "2. Google Drive" [ref=e311]
+        - button "Thử ngay với dữ liệu mẫu (Word .docx, PDF, Ảnh...)" [active] [ref=e315]
+      - generic [ref=e321]:
+        - heading "Kéo thả các tệp hoặc thư mục tài liệu vào đây" [level=3] [ref=e326]
+        - paragraph [ref=e327]:
+          - text: Hỗ trợ tệp
+          - strong [ref=e328]: Word (.docx, .doc)
+          - text: ","
+          - strong [ref=e329]: PDF (.pdf)
+          - text: và hình ảnh
+          - strong [ref=e330]: .png, .jpg, .jpeg, .webp
+          - text: ". Quy tắc đặt tên mặc định:"
+          - code [ref=e331]: "[Tên_gốc].[Số_thứ_tự].[định_dạng]"
+          - text: "(ví dụ: VanBan_01.docx, VanBan_02.docx, BC.0.pdf)."
+        - generic [ref=e332]:
+          - button "Chọn các tệp lẻ" [ref=e333] [cursor=pointer]
+          - button "Chọn toàn bộ thư mục" [ref=e338] [cursor=pointer]
+      - generic [ref=e343]:
+        - generic [ref=e348]:
+          - text: "Quy tắc SRS: Tự động gom nhóm các tệp có chung"
+          - strong [ref=e349]: "[Tên_gốc]"
+          - text: và sắp xếp thứ tự
+          - strong [ref=e350]: "[Số_thứ_tự]"
+          - text: (0, 1, 2, 3...) thành
+          - strong [ref=e351]: "[Tên_gốc].pdf"
+          - text: .
+        - generic [ref=e352]:
+          - generic [ref=e353]: PDF
+          - generic [ref=e355]: PNG / JPG / JPEG / WEBP
+    - generic [ref=e357]:
+      - heading "Chưa có tệp tài liệu nào được nạp" [level=3] [ref=e363]
+      - paragraph [ref=e364]:
+        - text: Chọn tệp từ máy tính hoặc Google Drive. Hệ thống tự động phân tích và sắp xếp theo
+        - strong [ref=e365]: Natural Sort
+        - text: (BC_02 đứng trước BC_10), cảnh báo nếu thiếu số thứ tự và cho phép kéo thả đổi trang tùy ý.
+      - button "Nạp ngay dữ liệu mẫu nâng cao (Natural Sort, Hậu tố trang, Dấu ngoặc)" [ref=e366] [cursor=pointer]
