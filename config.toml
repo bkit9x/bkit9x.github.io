@@ -119,15 +119,6 @@ url = "/twitter/"
   icon = "eva eva-twitter"
 
 [["$manuMain"]]
-name = "GitHub"
-weight = 80
-identifier = "github"
-url = "/github/"
-
-  ["$manuMain".params]
-  icon = "eva eva-github"
-
-[["$manuMain"]]
 name = "Search"
 weight = 999
 identifier = "search"
@@ -171,15 +162,6 @@ url = "/archives/"
 
   [menu.main.params]
   icon = "eva eva-bar-chart"
-
-[[menu.main]]
-name = "GitHub"
-weight = 80
-identifier = "github"
-url = "/github/"
-
-  [menu.main.params]
-  icon = "eva eva-github"
 
 [[menu.main]]
 name = "Search"

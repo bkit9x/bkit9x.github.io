@@ -1,0 +1,8 @@
+{{- $pages := where .Site.RegularPages "Type" "in" (slice "posts" "status") -}}
+{{- $pages = where $pages "Params.hidden" "!=" true -}}
+{{- $rows := slice -}}
+{{- range $pages -}}
+    {{- $content := replaceRE "( )+?|\r?\n" " " (replaceRE "```(.|\n)+?```|{{.+?}}(.|\r?\n?)+?{{.+?}}|{{.+?}}|`(.+?)`" " " .RawContent | markdownify | plainify) -}}
+    {{- $rows = $rows | append (jsonify (slice .Title (.Date.Format "2006-01-02") .RelPermalink $content)) -}}
+{{- end -}}
+{{- printf "[%s]" (delimit $rows ",") -}}
