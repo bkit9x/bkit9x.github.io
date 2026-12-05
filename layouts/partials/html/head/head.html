@@ -16,6 +16,7 @@
 <meta itemprop="name" content="{{- $title -}}" />
 <link href="{{- `index.xml` | absURL -}}" title="{{- $title -}}" type="application/rss+xml" rel="alternate" />
 <title>{{- $title -}}</title>
+<link rel="canonical" href="{{ .Permalink }}" />
 {{- $sassTemplate := resources.Get "sass/main.scss" -}}
 {{- $styles := $sassTemplate | resources.ExecuteAsTemplate "main.css" . | css.Sass | postCSS (dict "config" "postcss.config.js") -}}
 

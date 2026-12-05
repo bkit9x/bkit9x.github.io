@@ -318,6 +318,7 @@ osEnv = [ ".*" ]
 disable = true
 
 [languages.en-us]
+locale = "vi-VN"
 contentDir = "content/en-us"
 label = "English"
 

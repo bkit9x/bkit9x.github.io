@@ -1,5 +1,6 @@
 ---
 title: "Liên kết"
+description: "Bộ công cụ trực tuyến của Kha: xử lý PDF, chỉnh sửa SVG, văn bản tiếng Việt, thiết kế PowerPoint, chỉnh sửa ảnh và chẩn đoán lỗi Rubik 3×3."
 date: 2021-08-23T15:26:35+08:00
 layout: "links"
 ---
