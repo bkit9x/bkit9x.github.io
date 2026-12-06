@@ -16,3 +16,4 @@ layout: "links"
 | [SnapFlow](https://flow.kha.us.ci/) | Chỉnh sửa, chú thích và chuẩn bị ảnh trên trình duyệt. | [Giới thiệu SnapFlow]({{< ref "posts/gioi-thieu-snapflow" >}}) | [Hướng dẫn sử dụng](https://flow.kha.us.ci/huong-dan.html) |
 | [RubikDoctor](https://rubik.kha.us.ci/) | Kiểm tra Rubik lắp sai và xem hướng dẫn giải 3D. | [Giới thiệu RubikDoctor]({{< ref "posts/gioi-thieu-rubikdoctor" >}}) | [Hướng dẫn sử dụng](https://rubik.kha.us.ci/huong-dan.html) |
 | [Bảng Dữ Liệu HTML](https://table.kha.us.ci/) | Mở, lọc, sắp xếp và xuất Excel, CSV, JSON. | — | [Hướng dẫn sử dụng](https://table.kha.us.ci/huong-dan.html) |
+| [SmartCourt Pro](https://smartcourt.kha.us.ci/) | Đặt sân thể thao, VietQR và quản trị doanh thu. | [Giới thiệu SmartCourt Pro]({{< ref "posts/gioi-thieu-smartcourt" >}}) | [Bản demo](https://smartcourt.kha.us.ci/) |
