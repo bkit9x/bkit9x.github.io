@@ -4,6 +4,7 @@ date: 2017-01-14T06:31:45+00:00
 layout: "page"
 type: page
 comments: false
+description: "Về Kha: nền tảng công nghệ thông tin, kinh nghiệm phát triển web với C#, ASP.NET, SQL Server và các công cụ hữu ích tự xây dựng."
 ---
 
 # Chào bạn, mình là Kha

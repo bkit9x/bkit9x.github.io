@@ -212,7 +212,7 @@ featuredImageHeight = "42%"
 defaultFeaturedImage = false
 author = "HoangKha"
 keywords = [ "HoangKha", "Lập trình web", "blog công nghệ web", "ứng dụng công nghệ" ]
-description = "Blog chia sẻ kiến thức về lập trình mà tôi biết được qua quá trình học tập và làm việc."
+description = "Blog của Kha: giới thiệu công cụ lập trình, ứng dụng web và phần mềm hữu ích, cùng kinh nghiệm xây dựng sản phẩm thực tế."
 
   [params.announcement]
   enabled = true
@@ -270,7 +270,7 @@ description = "Blog chia sẻ kiến thức về lập trình mà tôi biết đ
   url = "https://creativecommons.org/licenses/by-nc-nd/4.0"
 
   [params.github]
-  id = "torvalds"
+  id = "bkit9x"
   minStars = 5
 
   [params.twitter]
@@ -305,7 +305,7 @@ description = "Blog chia sẻ kiến thức về lập trình mà tôi biết đ
 
     [params.opengraph.twitter]
     cardType = "summary_large_image"
-    site = "@Ice_Hazymoon"
+    site = ""
 
 [build]
 noJSConfigInAssets = true
