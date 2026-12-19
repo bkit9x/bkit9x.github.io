@@ -13,7 +13,7 @@
     <meta name="keywords" content="{{- range union (union .Params.tags .Params.categories) .Site.Params.keywords -}}{{ . }},{{- end -}}" />
 {{- end -}}
 <meta name="description" content="{{- $description -}}" />
-{{- with .Params.robots }}<meta name="robots" content="{{- . -}}" />{{- end }}
+{{- if .Params.robots }}<meta name="robots" content="{{- .Params.robots -}}" />{{- else if in (slice "taxonomy" "term" "section") .Kind }}<meta name="robots" content="noindex, follow" />{{- end }}
 <meta itemprop="description" content="{{- $description -}}" />
 <meta http-equiv="X-UA-Compatible" content="ie=edge" />
 <meta itemprop="name" content="{{- $title -}}" />
