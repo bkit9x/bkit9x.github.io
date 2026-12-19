@@ -1,6 +1,6 @@
 ---
 title: "Bảng Dữ Liệu HTML: lọc, sắp xếp và xuất Excel, CSV, JSON ngay trên trình duyệt"
-date: 2026-12-19T15:30:00+07:00
+date: 2026-12-19T15:20:00+07:00
 draft: false
 slug: "gioi-thieu-bang-du-lieu-html"
 summary: "Mở Excel nhiều sheet, CSV, TSV hoặc JSON, lọc nhiều tầng, sắp xếp đa cấp và xuất báo cáo ngay trên trình duyệt, không cần tải dữ liệu lên máy chủ."
