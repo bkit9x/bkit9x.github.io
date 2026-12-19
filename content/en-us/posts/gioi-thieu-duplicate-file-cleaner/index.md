@@ -3,8 +3,8 @@ title: "Duplicate File Cleaner: tìm file trùng, dọn ổ đĩa và rà file n
 date: 2026-12-19T15:05:00+07:00
 draft: false
 slug: "gioi-thieu-duplicate-file-cleaner"
-summary: "Phần mềm Windows giúp tìm file trùng, dọn ổ đĩa, rà file chứa mật khẩu/token và mời cộng đồng đóng góp trên GitHub."
-description: "Duplicate File Cleaner là phần mềm Windows giúp tìm file trùng, dọn ổ đĩa, rà file chứa mật khẩu/token và mời cộng đồng đóng góp trên GitHub."
+summary: "Phần mềm Windows mã nguồn mở MIT giúp tìm file trùng, dọn ổ đĩa, rà file chứa mật khẩu/token và mời cộng đồng đóng góp trên GitHub."
+description: "Duplicate File Cleaner là phần mềm Windows mã nguồn mở MIT giúp tìm file trùng, dọn ổ đĩa và rà file chứa mật khẩu/token."
 featured_image: "workspace.jpg"
 categories:
   - Sản phẩm
@@ -15,6 +15,7 @@ tags:
   - Rust
   - Tauri
   - GitHub
+  - Mã nguồn mở
 ---
 
 # Duplicate File Cleaner
@@ -26,8 +27,9 @@ về hai lần, thư mục dự án cũ chứa cả `node_modules`, và đâu đ
 **Duplicate File Cleaner** là phần mềm Windows tôi xây dựng để xử lý đúng
 những việc đó trong một chỗ: tìm file trùng thật sự giống hệt nhau, dọn
 các file ngốn đĩa, và rà soát file chứa thông tin nhạy cảm trước khi chúng
-bị gửi nhầm lên Git hay chia sẻ cho người khác. Mã nguồn đã được công khai
-trên GitHub và dự án mời cộng đồng cùng đóng góp.
+bị gửi nhầm lên Git hay chia sẻ cho người khác. Đây là phần mềm **mã
+nguồn mở theo giấy phép MIT** trên GitHub và dự án mời cộng đồng cùng
+đóng góp.
 
 [**Tải bản mới nhất v0.5.0**](https://github.com/hkit9xorg/duplicate-file-cleaner/releases/tag/v0.5.0) · [**Xem mã nguồn trên GitHub**](https://github.com/hkit9xorg/duplicate-file-cleaner)
 
@@ -144,9 +146,11 @@ dòng kết quả. Đường dẫn dài hơn 260 ký tự, file ẩn, symlink v�
 
 ## Mời cộng đồng đóng góp
 
-Mã nguồn đã công khai tại
-[github.com/hkit9xorg/duplicate-file-cleaner](https://github.com/hkit9xorg/duplicate-file-cleaner).
-Mọi người đều có thể tham gia:
+Mã nguồn mở theo **giấy phép MIT** tại
+[github.com/hkit9xorg/duplicate-file-cleaner](https://github.com/hkit9xorg/duplicate-file-cleaner):
+bạn được dùng, sửa đổi và phân phối lại, kể cả cho mục đích thương mại,
+miễn là giữ thông báo bản quyền và nội dung giấy phép. Mọi người đều có
+thể tham gia đóng góp:
 
 - **Báo lỗi hoặc đề xuất tính năng** qua
   [Issues](https://github.com/hkit9xorg/duplicate-file-cleaner/issues/new/choose),
