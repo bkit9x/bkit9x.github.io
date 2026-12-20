@@ -13,11 +13,15 @@ tags:
   - Báo cáo đồ án
   - Slide bảo vệ
 toc: true
+featured_image: "chon-code-do-an-cntt-bao-cao-slide.jpg"
 ---
 
 Chọn đề tài đồ án thường khó ở chỗ vừa phải kịp tiến độ, vừa phải hiểu đủ sâu để bảo vệ. Một bộ code chạy được nhưng không có báo cáo, không có slide hoặc không cài đặt lại được trên máy khác sẽ tốn thêm nhiều ngày ở giai đoạn cuối.
 
 Bài này tổng hợp các tiêu chí mình dùng khi đánh giá một bộ **code đồ án CNTT**, kèm nơi tham khảo các đề tài đã đóng gói sẵn báo cáo và slide.
+
+![Sinh viên Việt Nam chuẩn bị bảo vệ đồ án CNTT với laptop hiện phần mềm quản lý, báo cáo in và slide kiến trúc hệ thống](chon-code-do-an-cntt-bao-cao-slide.jpg)
+*Chuẩn bị đầy đủ code, báo cáo và slide trước buổi bảo vệ đồ án CNTT.*
 
 ## 1. Chọn đề tài theo công nghệ mình đã quen
 
@@ -34,6 +38,9 @@ Một bộ đồ án hoàn chỉnh nên có:
 - **Slide bảo vệ** tóm tắt bài toán, kiến trúc, chức năng chính và hướng phát triển.
 - **Hướng dẫn cài đặt** ghi rõ phiên bản phần mềm, cách tạo cơ sở dữ liệu và tài khoản đăng nhập ban đầu.
 
+![Kiểm tra bốn phần bàn giao đồ án CNTT gồm mã nguồn, báo cáo in, slide trình bày và sổ hướng dẫn cài đặt](kiem-tra-bon-phan-ban-giao-do-an.jpg)
+*Bốn phần bàn giao cần kiểm tra trước khi nhận code đồ án: mã nguồn, báo cáo, slide và hướng dẫn cài đặt.*
+
 Thiếu một trong bốn phần trên, thời gian tự bổ sung thường dài hơn nhiều so với chênh lệch giá giữa các bộ code.
 
 ## 3. Xem ảnh giao diện và dữ liệu mẫu trước
@@ -43,6 +50,9 @@ Thiếu một trong bốn phần trên, thời gian tự bổ sung thường dà
 Các sản phẩm đang mở bán được liệt kê tại [trang code đồ án](https://hotrolaptrinh.github.io/code-do-an/), mỗi sản phẩm ghi rõ công nghệ, tài liệu kèm theo và giá.
 
 ## 4. Chuẩn bị cho buổi bảo vệ ngay từ đầu
+
+![Sinh viên thuyết trình bảo vệ đồ án CNTT trước hội đồng với màn hình chiếu sơ đồ kiến trúc hệ thống phần mềm](chuan-bi-bao-ve-do-an-cntt.jpg)
+*Trình bày kiến trúc hệ thống và trả lời câu hỏi của hội đồng trong buổi bảo vệ đồ án.*
 
 Hội đồng thường hỏi về lý do chọn đề tài, cách thiết kế cơ sở dữ liệu, phân quyền người dùng và cách xử lý lỗi. Nếu dùng code có sẵn làm nền, bạn vẫn cần đọc lại toàn bộ luồng chính, đổi dữ liệu mẫu theo ngữ cảnh của mình và tự chạy thử các chức năng sẽ trình diễn.
 
